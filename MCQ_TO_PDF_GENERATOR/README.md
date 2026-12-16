@@ -1,2 +1,2 @@
-# PDF to MCQ Gener
+# PDF to MCQ Generator
 https://share.gemini.google/U60IyqfIJpTJ
