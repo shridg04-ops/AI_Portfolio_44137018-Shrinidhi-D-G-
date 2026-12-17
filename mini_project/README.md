@@ -14,6 +14,15 @@ The **AI-24 Marketing Campaign Performance Reporter** solves this by allowing us
 
 ---
 
+## Test results
+
+* **CSV Upload & Validation (TC-01):** Uploaded `campaigns.csv` (5.3 KB) containing multi-channel campaign rows. The app validated the file cleanly (`CSV file is valid!`) and loaded the dataset without upload errors.
+* **KPI & Channel Metrics Calculation (TC-02):** Verified campaign-level and channel-level metrics (CTR, conversion rate, CPC, and cost per conversion) across Google, Email, LinkedIn, YouTube, Instagram, and Facebook. Both summary tables and the Spend and Conversions bar charts rendered properly.
+* **AI Executive Report & Recommendations (TC-03):** Clicked **Generate AI Report** on the loaded dataset. The app sent the summary to the AI step and generated an Executive Summary, Budget Shift Recommendations, and a 5-Slide Presentation Outline.
+* **Edge & Missing Values Check (TC-04):** Tested/checked handling for missing values, zero values, or invalid inputs so the app avoids crashes or division-by-zero errors *(update this bullet with the exact behavior you observed on your edge-case run)*.
+* **Visual Proof:** See `test-results.pdf` (and/or screenshots in `screenshots/`) for the full run output from the live Streamlit app[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span).
+
+
 ## Workflow & Prompts
 
 ### Application Workflow
@@ -44,12 +53,3 @@ REQUIREMENTS:
 CONSTRAINTS:
 - Use only the figures provided in DATA; do not fabricate metrics.
 - Keep the tone clear, objective, and easy to scan with bullet points.
-
-#### Test results
-
-* **CSV Upload & Validation (TC-01):** Uploaded `campaigns.csv` (5.3 KB) containing multi-channel campaign rows. The app validated the file cleanly (`CSV file is valid!`) and loaded the dataset without upload errors.
-* **KPI & Channel Metrics Calculation (TC-02):** Verified campaign-level and channel-level metrics (CTR, conversion rate, CPC, and cost per conversion) across Google, Email, LinkedIn, YouTube, Instagram, and Facebook. Both summary tables and the Spend and Conversions bar charts rendered properly.
-* **AI Executive Report & Recommendations (TC-03):** Clicked **Generate AI Report** on the loaded dataset. The app sent the summary to the AI step and generated an Executive Summary, Budget Shift Recommendations, and a 5-Slide Presentation Outline.
-* **Edge & Missing Values Check (TC-04):** Tested/checked handling for missing values, zero values, or invalid inputs so the app avoids crashes or division-by-zero errors *(update this bullet with the exact behavior you observed on your edge-case run)*.
-* **Visual Proof:** See `test-results.pdf` (and/or screenshots in `screenshots/`) for the full run output from the live Streamlit app[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span).
-
