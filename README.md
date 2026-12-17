@@ -1,19 +1,19 @@
-AI Portfolio – SHRINIDHI D G
+# AI Portfolio – SHRINIDHI D G
 
-About Me
+# About Me
 
 Hi! I'm SHRINIDHI D G, an Electronics and Communication Engineering student interested in Artificial Intelligence, technology, problem-solving, and software development.
 
 This repository showcases my learning journey, practical assignments, projects, and experiments completed during my AI training.
 
-Course Details
+# Course Details
 
 - Name: SHRINIDHI D G
 - Register Number: 44137018
 - Course: Phase 3 Technical Training
 - Training: SIST Phase 3 – AI Training
 
-Skills Learned
+# Skills Learned
 
 Through this training, I have explored and practised:
 
@@ -24,7 +24,7 @@ Through this training, I have explored and practised:
 - Problem Solving: Identifying bugs and implementing solutions.
 - Reflection and Documentation: Recording learning progress and evaluating outcomes.
 
-Portfolio Contents
+# Portfolio Contents
 
 Folder| Description
 PROMPT_TEMPLATE| Prompt templates and before/after prompt improvements
@@ -34,13 +34,13 @@ REFLECTION| Training reflections and learning outcomes
 movie-recommendation-assistant| Individual AI mini-project
 02_12_2026| Training activities and related materials
 
-Individual AI Project
+# Individual AI Project
 
 Marketing Campaign Performance Reporter
 
 An individual mini-project developed as part of my AI training to explore practical applications of artificial intelligence.
 
-Learning Outcome
+# Learning Outcome
 
 This training helped me understand how to use AI tools effectively, improve my problem-solving approach, debug code, create useful prompts, and apply AI concepts through practical projects.
 
