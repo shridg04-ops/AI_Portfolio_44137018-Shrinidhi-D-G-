@@ -45,7 +45,7 @@ CONSTRAINTS:
 - Use only the figures provided in DATA; do not fabricate metrics.
 - Keep the tone clear, objective, and easy to scan with bullet points.
 
-## Test Results
+#### Test Results
 
 * **CSV Upload & Validation (TC-01):** Uploaded `campaigns.csv` (5.3 KB) containing multi-channel campaign rows. The app validated the file cleanly (`CSV file is valid!`) and loaded the dataset without upload errors.
 * **KPI & Channel Metrics Calculation (TC-02):** Verified campaign-level and channel-level metrics (CTR, conversion rate, CPC, and cost per conversion) across Google, Email, LinkedIn, YouTube, Instagram, and Facebook. Both summary tables and the Spend and Conversions bar charts rendered properly.
