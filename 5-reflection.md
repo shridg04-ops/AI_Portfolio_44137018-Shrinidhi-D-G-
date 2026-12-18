@@ -2,7 +2,7 @@
 
 SHRINIDHI D G - 44137018
 
-## 1. Key Learnings
+## Key Learnings
 
 Through this training, I gained practical knowledge and experience in the following areas:
 
