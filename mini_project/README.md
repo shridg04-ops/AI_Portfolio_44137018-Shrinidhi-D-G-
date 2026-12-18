@@ -9,8 +9,8 @@ Marketing teams often track campaign performance across raw spreadsheets or CSV 
 The **AI-24 Marketing Campaign Performance Reporter** solves this by allowing users to upload or input campaign data, automatically computing key performance indicators (KPIs), and generating a structured, plain-English AI performance report with actionable recommendations.
 
 * **Target Users:** Marketing analysts, small business owners, and campaign managers.
-* **Input:** Structured campaign data (CSV/table or form inputs with metrics like impressions, clicks, conversions, spend, and revenue).
-* **Output:** Calculated KPIs (CTR, CPC, conversion rate, ROAS/ROI) plus an AI-generated executive summary, channel highlights, and next-step recommendations.
+* **Input:** A CSV file containing campaign data such as campaign ID, channel, start date, spend, impressions, clicks, and conversions.
+* **Output:** Calculated KPIs (Click-Through Rate, Conversion Rate, Cost Per Click, and Cost Per Conversion), channel-wise performance summaries, visual charts, and an AI-generated performance report with recommendations.
 
 ---
 
@@ -19,15 +19,15 @@ The **AI-24 Marketing Campaign Performance Reporter** solves this by allowing us
 * **CSV Upload & Validation (TC-01):** Uploaded `campaigns.csv` (5.3 KB) containing multi-channel campaign rows. The app validated the file cleanly (`CSV file is valid!`) and loaded the dataset without upload errors.
 * **KPI & Channel Metrics Calculation (TC-02):** Verified campaign-level and channel-level metrics (CTR, conversion rate, CPC, and cost per conversion) across Google, Email, LinkedIn, YouTube, Instagram, and Facebook. Both summary tables and the Spend and Conversions bar charts rendered properly.
 * **AI Executive Report & Recommendations (TC-03):** Clicked **Generate AI Report** on the loaded dataset. The app sent the summary to the AI step and generated an Executive Summary, Budget Shift Recommendations, and a 5-Slide Presentation Outline.
-* **Edge & Missing Values Check (TC-04):** Tested/checked handling for missing values, zero values, or invalid inputs so the app avoids crashes or division-by-zero errors *(update this bullet with the exact behavior you observed on your edge-case run)*.
-* **Visual Proof:** See `test-results.pdf` (and/or screenshots in `screenshots/`) for the full run output from the live Streamlit app[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span).
+* **Edge & Missing Values Check (TC-04):** The application checks for empty CSV files and missing required columns. It also handles zero denominators during KPI calculations to avoid division-by-zero errors. Additional validation for missing values and invalid numeric inputs can be implemented to improve data reliability.
+* **Visual Proof:** Refer to `test-results.pdf` for screenshots and evidence of the application's testing and output.
 
 
 ## Workflow & Prompts
 
 ### Application Workflow
-1. **Data Input:** User provides campaign metrics via file upload or form entry.
-2. **Validation & Preprocessing:** The app checks for required columns, missing values, and non-numeric or negative entries.
+1. **Data Input:** The user uploads a CSV file containing marketing campaign data through the Streamlit application.
+2. **Validation & Preprocessing:** The application checks whether the uploaded CSV file is empty and verifies that all required columns are present before processing the data.
 3. **KPI Computation:** Python/Pandas calculates core campaign metrics accurately before calling the AI model (so the AI interprets verified numbers instead of doing raw math).
 4. **Prompt Construction:** Verified summary metrics and channel breakdowns are inserted into a structured prompt template.
 5. **AI Report Generation:** The app sends the request to the LLM API and handles the response cleanly (including error handling if the request fails or times out).
@@ -48,7 +48,7 @@ REQUIREMENTS:
 1. Executive Summary (2–3 sentences highlighting overall performance).
 2. Top Performing Channels/Campaigns (cite exact numbers from the data).
 3. Underperforming Areas & Potential Causes (do not invent data not present in the input).
-4. Actionable Recommendations (3 specific next steps to improve ROI/ROAS).
+4. Actionable Recommendations (3 specific next steps to improve campaign performance and marketing efficiency).
 
 CONSTRAINTS:
 - Use only the figures provided in DATA; do not fabricate metrics.
