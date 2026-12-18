@@ -6,7 +6,7 @@ Live App: https://ie5vyedybv7ytkgvev8byk.streamlit.app/
 ## Problem Statement
 Marketing teams often track campaign performance across raw spreadsheets or CSV exports containing metrics such as impressions, clicks, conversions, ad spend, and revenue. Manually analyzing these numbers, spotting underperforming channels, and writing clear stakeholder summaries is slow and error-prone.
 
-The **AI-24 Marketing Campaign Performance Reporter** solves this by allowing users to upload or input campaign data, automatically computing key performance indicators (KPIs), and generating a structured, plain-English AI performance report with actionable recommendations.
+The **AI-24 Marketing Campaign Performance Reporter** solves this by allowing users to upload campaign data, automatically computing key performance indicators (KPIs), and generating a structured, plain-English AI performance report with actionable recommendations.
 
 * **Target Users:** Marketing analysts, small business owners, and campaign managers.
 * **Input:** A CSV file containing campaign data such as campaign ID, channel, start date, spend, impressions, clicks, and conversions.
