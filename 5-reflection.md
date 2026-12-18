@@ -20,10 +20,11 @@ During these five days, I learned several new concepts and understood how AI can
 - Productivity Tasks: Explored how AI can help with documentation, content creation, summarization and completing tasks more efficiently.
 Overall, these five days helped me understand how to communicate with AI and use it as a learning and productivity tool.
 1. **My Mini Project**
-Project Title: Job Posting Skill Extractor
-I developed a mini project using Python, Streamlit, Pandas and the Groq AI API. The project extracts important technical and non-technical skills from job descriptions.
-I worked on creating the application, handling CSV files and integrating the AI API to analyse job postings. Through this project, I learned how AI can be integrated into a real-world application.
-Outcome: Successfully developed an application that helps identify skills required in job postings and makes job requirement analysis easier.
+Project Title: AI-24 Marketing Campaign Performance Reporter
+I developed a mini project using Python, Streamlit, Pandas, and the Groq AI API. The application analyses marketing campaign data from CSV files and generates performance reports using AI.
+I worked on building the Streamlit application, handling CSV uploads, calculating key performance indicators (KPIs) such as Click-Through Rate (CTR), Conversion Rate, Cost Per Click (CPC), and Cost Per Conversion, and integrating the Groq AI API to generate campaign insights.
+Through this project, I learned how to process real-world data, calculate marketing performance metrics, create visualisations, and integrate AI into a practical application.
+Outcome: Successfully developed an application that helps analyse marketing campaign performance, compare campaign results, and generate AI-powered insights to support better marketing decisions.
 2. **My Confidence About AI**
 Before the AI Class: My confidence in using AI was around 4/10. I mainly used AI for getting answers and basic information.
 After the AI Class: My confidence has improved to 8/10. I now understand how to write better prompts, use AI for coding and productivity, and verify its responses instead of blindly trusting them.
