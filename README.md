@@ -26,13 +26,14 @@ Through this training, I have explored and practised:
 
 # Portfolio Contents
 
-Folder| Description
-1-prompt-templates| Prompt templates and before/after prompt improvements
-2-ai-coding| AI-assisted coding exercises and debugging
-3-productivity| AI-powered productivity tasks
-5-reflection| Training reflections and learning outcomes
-mini_project| Individual AI mini-project
-02_12_2026(SQL WORKS)| Training activities and related materials
+| Folder / File | Description |
+|---|---|
+| `1-prompt-templates/` | Prompt templates and prompt improvements |
+| `2-ai-coding/` | AI-assisted coding exercises and debugging |
+| `3-productivity/` | AI-powered productivity tasks |
+| `5-reflection.md` | Training reflections and learning outcomes |
+| `mini_project/` | Individual AI mini-project |
+| `02_12_2026(SQL Works)/` | SQL training activities and materials |
 
 # Individual AI Project
 
