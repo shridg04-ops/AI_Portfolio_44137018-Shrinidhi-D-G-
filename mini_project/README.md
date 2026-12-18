@@ -45,14 +45,16 @@ DATA:
 {computed_campaign_metrics_summary}
 
 REQUIREMENTS:
-1. Executive Summary (2–3 sentences highlighting overall performance).
-2. Top Performing Channels/Campaigns (cite exact numbers from the data).
-3. Underperforming Areas & Potential Causes (do not invent data not present in the input).
-4. Budget Shift Recommendations
+1. Executive Summary
+   - Write a concise summary of the best and worst campaign performance.
+   - Maximum 200 words.
+
+2. Budget Shift Recommendations
    - Recommend reasonable budget shifts between channels.
    - Give a short reason for each recommendation.
-   - Clearly label recommendations as suggestions.
-5. 5-Slide Presentation Outline
+   - Clearly label these as suggestions.
+
+3. 5-Slide Presentation Outline
    - Create exactly 5 slides.
    - Give each slide a title and 2–3 bullet points.
 
